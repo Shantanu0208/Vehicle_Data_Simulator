@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Background image (large binary, download locally)
+r8.jpg
+*.jpg
+*.jpeg
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
